@@ -1,4 +1,4 @@
-# Olá, eu sou Gil Alberice 👋
+# Olá, eu sou Gil Alberice 
 
 Desenvolvedor de Software com foco em construção de aplicações web, mobile e sistemas integrados, unindo código limpo, arquitetura sólida e olhar apurado para **UI/UX** e design visual.
 
