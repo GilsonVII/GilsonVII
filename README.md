@@ -2,10 +2,10 @@
 
 Desenvolvedor de Software com foco em construção de aplicações web, mobile e sistemas integrados, unindo código limpo, arquitetura sólida e olhar apurado para **UI/UX** e design visual.
 
-- 🔭 Atualmente desenvolvendo projetos com **TypeScript, React/React Native, Java e bancos relacionais**
-- 🌱 Explorando **Sistemas Embarcados (Arduino/ESP32)**, **Desenvolvimento de Jogos (Godot)** e práticas de **Cybersecurity**
-- 🎨 Experiência complementar em **Design Gráfico, Ilustração e Prototipação UI/UX**
-- 📫 Como falar comigo: **[gilsonjalberice@gmail.com](mailto:gilsonjalberice@gmail.com)** | **[LinkedIn](https://www.linkedin.com/in/gilson-j-alberice-0b445730b/)**
+🔭 Atualmente desenvolvendo projetos com **TypeScript, React/React Native, Java e bancos relacionais**
+🌱 Explorando **Sistemas Embarcados (Arduino/ESP32)**, **Desenvolvimento de Jogos (Godot)** e práticas de **Cybersecurity**
+🎨 Experiência complementar em **Design Gráfico, Ilustração e Prototipação UI/UX**
+📫 Como falar comigo: **[gilsonjalberice@gmail.com](mailto:gilsonjalberice@gmail.com)** | **[LinkedIn](https://www.linkedin.com/in/gilson-j-alberice-0b445730b/)**
 
 ---
 
