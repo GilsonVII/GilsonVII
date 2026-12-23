@@ -45,5 +45,6 @@ Desenvolvedor de Software com foco em construção de aplicações web, mobile e
 ---
 
 ### 🚀 Projetos em Destaque
-* **[API SafeHome](https://github.com/GilsonVII/ApiDoAppDeSaudeMental)** — Api do App Safehome.
-* **[FrontEnd SafeHome](https://github.com/GilsonVII/SafeHomeFrontEnd)** — FrontEnd do App Safehome.
+* **[API SafeHome](https://github.com/GilsonVII/ApiDoAppDeSaudeMental)**  Api do App Safehome.
+  
+* **[FrontEnd SafeHome](https://github.com/GilsonVII/SafeHomeFrontEnd)**  FrontEnd do App Safehome.
